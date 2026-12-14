@@ -41,4 +41,4 @@ jobs:
         with:
           name: NEXORA-APK
           path: bin/*.apk
-cat .github/workflows/android.yml
+
