@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/user.json
+progress.json
+*_backup.py
+.env
